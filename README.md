@@ -1,2 +1,2 @@
-# Ds-prectical-
+# Ds-practical-
 Data structure prectical programs in c
